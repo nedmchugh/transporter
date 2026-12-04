@@ -6,6 +6,15 @@ the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-12-03
+
+### Changed
+
+- Built with `lukechampine.com/blake3` v1.5.3 (was v1.4.1), the library
+  that computes the BLAKE3 file hashes.
+- The Docker build (`make docker-build`, `scripts/install.sh`) uses a
+  refreshed `golang:1.27.4-bookworm` image.
+
 ## [0.2.1] - 2026-11-21
 
 ### Added
@@ -59,7 +68,8 @@ the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Documentation: README, architecture, protocol, security, testing, and the
   decisions log.
 
-[Unreleased]: https://github.com/nedmchugh/transporter/compare/v0.2.1...HEAD
+[Unreleased]: https://github.com/nedmchugh/transporter/compare/v0.2.2...HEAD
+[0.2.2]: https://github.com/nedmchugh/transporter/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/nedmchugh/transporter/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/nedmchugh/transporter/compare/v0.1.1...v0.2.0
 [0.1.1]: https://github.com/nedmchugh/transporter/compare/v0.1.0...v0.1.1
