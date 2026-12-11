@@ -7,6 +7,12 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
+    # One pull request per week for all Go modules, so THIRD_PARTY_LICENSES
+    # is regenerated once ('make third-party') rather than once per bump.
+    groups:
+      go-modules:
+        patterns:
+          - "*"
   - package-ecosystem: github-actions
     directory: /
     schedule:
