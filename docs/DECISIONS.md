@@ -72,6 +72,19 @@ override earlier ones where they conflict.
   `miekg/dns v1.1.73`, `klauspost/cpuid/v2 v2.4.2`. The pinned-old-version
   notes in D-1.1 no longer apply.
 
+### 1.1c D-1.4: toolchain raised to Go 1.27.5 (2026-12-10)
+
+- govulncheck reported GO-2026-7038 (excessive memory use from unused JSON
+  errors in `encoding/json`) in Go 1.27.4, reached through `slog` debug
+  logging in `internal/recv`. It is fixed in Go 1.27.5.
+- `go.mod`: `toolchain go1.27.5`. The Docker build image is
+  `golang:1.27.5-bookworm`, pinned by digest
+  `sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f`
+  (D-9.7). The minimum stays Go 1.26 (D-1.3).
+- Every `actions/setup-go` step sets `check-latest: true`. Without it,
+  setup-go satisfies `1.27.x` from the runner's tool cache, which lagged
+  behind the release: CI kept building with 1.27.4 after 1.27.5 was out.
+
 ### 1.2 `github.com/flynn/noise` (SEC-1)
 
 - **Version:** v1.1.0 (2024-02-02, from `proxy.golang.org`). Repository not
