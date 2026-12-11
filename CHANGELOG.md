@@ -6,6 +6,12 @@ the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Security
+
+- Built with Go 1.27.5, which fixes GO-2026-7038 (excessive memory use
+  when decoding JSON, in `encoding/json`). The Docker build uses
+  `golang:1.27.5-bookworm`.
+
 ## [0.2.2] - 2026-12-03
 
 ### Changed
