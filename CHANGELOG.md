@@ -6,11 +6,19 @@ the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.2.3] - 2026-12-10
+
 ### Security
 
 - Built with Go 1.27.5, which fixes GO-2026-7038 (excessive memory use
   when decoding JSON, in `encoding/json`). The Docker build uses
   `golang:1.27.5-bookworm`.
+
+### Changed
+
+- Built with `github.com/miekg/dns` v1.1.74 (was v1.1.73),
+  `golang.org/x/sys` v0.51.0 (was v0.50.0), `golang.org/x/net` v0.63.0
+  (was v0.62.0) and `golang.org/x/crypto` v0.59.0 (was v0.58.0).
 
 ## [0.2.2] - 2026-12-03
 
@@ -74,7 +82,8 @@ the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Documentation: README, architecture, protocol, security, testing, and the
   decisions log.
 
-[Unreleased]: https://github.com/nedmchugh/transporter/compare/v0.2.2...HEAD
+[Unreleased]: https://github.com/nedmchugh/transporter/compare/v0.2.3...HEAD
+[0.2.3]: https://github.com/nedmchugh/transporter/compare/v0.2.2...v0.2.3
 [0.2.2]: https://github.com/nedmchugh/transporter/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/nedmchugh/transporter/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/nedmchugh/transporter/compare/v0.1.1...v0.2.0
