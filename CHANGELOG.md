@@ -6,6 +6,13 @@ the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.2.4] - 2026-12-17
+
+### Changed
+
+- Built with `golang.org/x/term` v0.49.0 (was v0.48.0) and
+  `golang.org/x/text` v0.45.0 (was v0.44.0).
+
 ## [0.2.3] - 2026-12-10
 
 ### Security
@@ -82,7 +89,8 @@ the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Documentation: README, architecture, protocol, security, testing, and the
   decisions log.
 
-[Unreleased]: https://github.com/nedmchugh/transporter/compare/v0.2.3...HEAD
+[Unreleased]: https://github.com/nedmchugh/transporter/compare/v0.2.4...HEAD
+[0.2.4]: https://github.com/nedmchugh/transporter/compare/v0.2.3...v0.2.4
 [0.2.3]: https://github.com/nedmchugh/transporter/compare/v0.2.2...v0.2.3
 [0.2.2]: https://github.com/nedmchugh/transporter/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/nedmchugh/transporter/compare/v0.2.0...v0.2.1
