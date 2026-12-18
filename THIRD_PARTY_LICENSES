@@ -537,7 +537,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ----------------------------------------------------------------------
 Module: golang.org/x/term
-Version: v0.48.0
+Version: v0.49.0
 
 Copyright 2009 The Go Authors.
 
@@ -569,7 +569,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ----------------------------------------------------------------------
 Module: golang.org/x/text
-Version: v0.44.0
+Version: v0.45.0
 
 Copyright 2009 The Go Authors.
 
