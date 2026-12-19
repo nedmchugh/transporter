@@ -852,9 +852,9 @@ decide them (requirements section 17).
    is Ned McHugh, in the README's License section and every file header
    (D-9.6).
 2. Review export-compliance obligations before distributing (LIC-8).
-3. Apply branch protection and repository settings
-   (`docs/branch-protection.md`, CI-8), and enable private vulnerability
-   reporting.
+3. Done: branch protection is applied to `main` and private vulnerability
+   reporting is enabled; `docs/branch-protection.md` records the live
+   settings (CI-8).
 4. Dependency licenses: all dependencies are on the LIC-3 allowlist, so
    nothing is outside it. Decide whether MPL-2.0 remains appropriate.
 5. Actions pinned by tag: none. Every action is pinned to a commit SHA
